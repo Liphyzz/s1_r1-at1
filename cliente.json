@@ -1,0 +1,30 @@
+{
+    "Clientes": [
+        {
+            "nome": "Cleitão",
+            "idade": "99",
+            "data_nasc": "11/11/1111",
+            "tipo_sangue": "AB-",
+            "CPF": "123456789-0",
+            "estado_civil": "solteiro",
+            "telefone": "(00)12345-6789",
+            "email": "cleitao@gmail.com",
+            "nacionalidade": "brasileiro",
+            "CEP": "99999-999"
+        }
+    ],
+    "Pedidos": [
+        {
+            "nome": "Cleitão",
+            "idade": "99",
+            "data_nasc": "11/11/1111",
+            "tipo_sangue": "AB-",
+            "CPF": "123456789-0",
+            "estado_civil": "solteiro",
+            "telefone": "(00)12345-6789",
+            "email": "cleitao@gmail.com",
+            "nacionalidade": "brasileiro",
+            "CEP": "99999-999"
+        }
+    ]
+}
